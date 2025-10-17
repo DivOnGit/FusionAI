@@ -1,0 +1,110 @@
+[PROJECT] Fusion AI
+[PHASE] <Phase 6>
+[GOAL] <Goal Summary>
+
+[REFERENCE] Folder structure (core/, modules/, utils/, docs/)
+[PREVIOUS SUMMARY] (Phase 5)
+
+“Let’s start coding the base version.”
+
+################### Phase 2 ###################
+
+[PROJECT] Fusion AI
+[PHASE] <Phase 2 — Voice I/O Modules>
+
+[REFERENCE] Folder structure (core/, modules/, utils/, docs/)
+[PREVIOUS SUMMARY]
+Hey, continuing the Fusion AI project.
+
+### Phase 1 Summary
+✅ Implemented thread-based EventBus for inter-module communication
+✅ Built FusionController to manage module lifecycles
+✅ Added dummy ai_listener and ai_speaker for event testing
+✅ Integrated graceful shutdown (SIGINT) and heartbeat logger
+✅ Verified smooth startup / shutdown with no race conditions
+
+Next Phase:
+🗣️ Phase 2 — Voice I/O Modules
+Goal: Replace dummy listener/speaker with real STT (speech-to-text) and TTS (text-to-speech) pipelines, ensuring thread safety and timing accuracy.
+
+“Let’s start coding the base version.”
+
+
+################### Phase 3 ###################
+
+[PROJECT] Fusion AI
+[PHASE] <Phase 3 — Intent & Command Router Layer>
+
+[REFERENCE] Folder structure (core/, modules/, utils/, docs/)
+[PREVIOUS SUMMARY]
+Objective: Replace direct callback Voice I/O with an event-driven model using EventBus.
+Status: ✅ Fully implemented and tested successfully.
+
+✅ Core Achievements
+
+EventBus Integration
+
+Listener, Speaker, and Manager now communicate via publish() / subscribe().
+
+Replaced callback coupling with a modular event architecture.
+
+| File                      | Purpose                                                        |
+| ------------------------- | -------------------------------------------------------------- |
+| `core/voice_manager.py`   | Routes `"voice.transcribed"` → `"voice.speak"`                 |
+| `modules/ai_listener.py`  | Publishes `"voice.transcribed"` events                         |
+| `modules/ai_speaker.py`   | Subscribes to `"voice.speak"` events & handles queued playback |
+| `modules/voice_logger.py` | Logs every recognized phrase to console + `logs/voice_log.txt` |
+| `run_voice_demo.py`       | Demo runner wiring EventBus + all components together          |
+
+
+“Let’s start coding the base version.”
+
+
+################### Phase 4 ###################
+
+[PROJECT] Fusion AI
+[PHASE] <Phase 4A: Intent Engine integration next>
+
+[REFERENCE] Folder structure (core/, modules/, utils/, docs/)
+[PREVIOUS SUMMARY]
+✅ Phase 3 Summary — Intent & Command Router Layer
+🎯 Objective
+
+Replace simple "voice.transcribed" → "voice.speak" routing with an intent-aware, event-driven architecture.
+
+🧩 System Behavior
+Component	Role	Verified Output
+AiListener	Publishes voice.transcribed events only for valid, confident input.	Empty / low-confidence dropped cleanly.
+VoiceManager	Routes recognized text into intents: announce:, play, or turn off.	Correctly triggered separate event types.
+IntentRouter (in run_voice_demo)	Handles high-level intents and republishes voice.speak responses.	📢, 🎵, 💡 handlers all fired as expected.
+AiSpeaker	Sequential playback (simulated / TTS), safe shutdown.	Queue drained and shutdown confirmed.
+VoiceLogger	Structured console + file logging.	All transcripts recorded in logs/voice_log.txt.
+EventBus	Central async backbone.	No missed or duplicate events.
+⚡ Achievements
+
+✅ Event-driven communication (no direct callbacks)
+
+✅ Intent recognition and routing layer
+
+✅ Graceful shutdown of all modules
+
+✅ Dropped meaningless/low-confidence input
+
+✅ Clean, thread-safe logging
+
+AiListener  ──►  "voice.transcribed"
+     │
+     ▼
+VoiceManager  ──►  "voice.speak"
+              ├─►  "device.announce"
+              ├─►  "music.command"
+              └─►  "device.command"
+     │
+     ▼
+IntentRouter Handlers  ──►  "voice.speak"
+     │
+     ▼
+AiSpeaker  🔊 playback
+
+
+“Let’s start coding the base version.”

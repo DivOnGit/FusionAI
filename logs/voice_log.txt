@@ -1,0 +1,40 @@
+
+
+=== Voice Log Session Started: 2025-10-10 16:21:10.725204 ===
+
+
+=== Voice Log Session Started: 2025-10-10 16:21:26.313545 ===
+
+
+=== Voice Log Session Started: 2025-10-10 16:21:47.431092 ===
+[2025-10-10 16:48:54] text="Hello Fusion AI, what's the weather?" confidence=0.81
+[2025-10-10 16:48:54] text='announce: Dinner is ready' confidence=0.8
+[2025-10-10 16:48:56] text='Play my favorite playlist' confidence=0.97
+[2025-10-10 16:48:57] text='Turn off the lights' confidence=0.88
+[2025-10-10 16:48:59] text=' ' confidence=0.83
+[2025-10-10 16:49:41] text="Hello Fusion AI, what's the weather?" confidence=0.99
+[2025-10-10 16:49:43] text='announce: Dinner is ready' confidence=0.78
+[2025-10-10 16:49:44] text='Play my favorite playlist' confidence=0.86
+[2025-10-10 16:49:45] text='Turn off the lights' confidence=0.99
+[2025-10-10 16:49:47] text=' ' confidence=0.84
+[2025-10-10 16:50:02] text="Hello Fusion AI, what's the weather?" confidence=0.95
+[2025-10-10 16:50:02] text='announce: Dinner is ready' confidence=0.72
+[2025-10-10 16:50:04] text='Play my favorite playlist' confidence=0.79
+[2025-10-10 16:50:05] text='Turn off the lights' confidence=0.7
+[2025-10-10 16:50:06] text=' ' confidence=0.82
+[2025-10-11 09:10:00] (0.81) Hello Fusion AI, what's the weather?
+[2025-10-11 09:10:02] (0.86) announce: Dinner is ready
+[2025-10-11 09:10:03] (0.63) Play my favorite playlist
+[2025-10-11 09:10:04] (0.61) Turn off the lights
+[2025-10-11 10:03:41] (n/a) announce: Dinner is ready, please join
+[2025-10-11 10:03:41] (n/a) play despacito by luis fonsi
+[2025-10-11 10:03:41] (n/a) turn off the living room lights
+[2025-10-11 10:03:41] (n/a) this is low confidence
+2025-10-11T04:34:48.187988Z | conf=0.93 | announce: Dinner is ready, please join
+2025-10-11T04:34:48.493806Z | conf=0.88 | play despacito by luis fonsi
+2025-10-11T04:34:48.805340Z | conf=0.95 | turn off the living room lights
+2025-10-11T04:34:49.119640Z | conf=0.40 | this is low confidence
+2025-10-11T04:40:57.167667Z | conf=0.93 | announce: Dinner is ready, please join
+2025-10-11T04:40:57.475723Z | conf=0.88 | play despacito by luis fonsi
+2025-10-11T04:40:57.789026Z | conf=0.95 | turn off the living room lights
+2025-10-11T04:40:58.102529Z | conf=0.40 | this is low confidence

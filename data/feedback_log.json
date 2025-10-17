@@ -1,0 +1,218 @@
+[
+    {
+        "timestamp": "2025-10-11T13:17:35",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:17:35",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:17:36",
+        "text": "turn off the living room lights",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:17:36",
+        "text": "this is low confidence",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:22:11",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:22:12",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:22:12",
+        "text": "turn off the living room lights",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:22:13",
+        "text": "this is low confidence",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:38:49",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:38:49",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:38:50",
+        "text": "turn off the living room lights",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:38:50",
+        "text": "this is low confidence",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:41:59",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:42:00",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:42:00",
+        "text": "turn off the living room lights",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:42:01",
+        "text": "this is low confidence",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:45:30",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:45:31",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:45:31",
+        "text": "turn off the living room lights",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:45:32",
+        "text": "this is low confidence",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:47:49",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:47:50",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:47:50",
+        "text": "turn off the living room lights",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:47:51",
+        "text": "this is low confidence",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:48:56",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:48:57",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:48:57",
+        "text": "turn off the living room lights",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T13:48:58",
+        "text": "this is low confidence",
+        "confidence": 0.0,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:18:59",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.356,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:18:59",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.571,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:19:00",
+        "text": "turn off the living room lights",
+        "confidence": 0.532,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:19:00",
+        "text": "this is low confidence",
+        "confidence": 0.377,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:23:26",
+        "text": "announce: Dinner is ready, please join",
+        "confidence": 0.356,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:23:26",
+        "text": "play despacito by luis fonsi",
+        "confidence": 0.571,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:23:27",
+        "text": "turn off the living room lights",
+        "confidence": 0.532,
+        "status": "unlabeled"
+    },
+    {
+        "timestamp": "2025-10-11T15:23:28",
+        "text": "this is low confidence",
+        "confidence": 0.377,
+        "status": "unlabeled"
+    }
+]
